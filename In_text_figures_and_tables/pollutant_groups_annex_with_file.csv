@@ -1,0 +1,190 @@
+Pollutant,Category
+Aluminium,Metals
+Antimony,Metals
+Arsenic,Metals
+Barium,Metals
+Berillium,Metals
+Bismuth,Metals
+Boron,Metals
+Cadmium,Metals
+Caesium,Metals
+Calcium,Metals
+Cerium,Metals
+Chromium,Metals
+Cobalt,Metals
+Copper,Metals
+Fluoride,Metals
+Gallium,Metals
+Iron,Metals
+Lanthanum,Metals
+Lead,Metals
+Lithium,Metals
+Magnesium,Metals
+Manganese,Metals
+Mercury,Metals
+Molybdenum,Metals
+Nickel,Metals
+Niobium,Metals
+Platinum,Metals
+Potassium,Metals
+Rubidium,Metals
+Selenium,Metals
+Silicon,Metals
+Silver,Metals
+Sodium,Metals
+Strontium,Metals
+Thallium,Metals
+Tin,Metals
+Titanium,Metals
+Tungsten,Metals
+Uranium,Metals
+Vanadium,Metals
+Yttrium,Metals
+Zinc,Metals
+Polypropylene,Plastics
+Polyethylene,Plastics
+Poly(hexadecyl) methacrylate,Plastics
+Low-density polyethylene,Plastics
+High-density polyethylene,Plastics
+Ethylene/ethyl acrylate copolymer,Plastics
+Microplastics,Plastics
+Naphtalene,Pesticides
+"2,4,5-T",Pesticides
+Dowicide 2,Pesticides
+"2,4,5-TP",Pesticides
+Dowicide 2s,Pesticides
+"2,4-D",Pesticides
+"2,4-DB",Pesticides
+Mitotane,Pesticides
+DDE,Pesticides
+DDT,Pesticides
+"2,4-DP",Pesticides
+Phenol,Pesticides
+Clopyralid,Pesticides
+Rhothane,Pesticides
+Neonicotinoid,Pesticides
+Acetochlor,Pesticides
+Chlordane,Pesticides
+Benzoic Acid,Pesticides
+Nitrophenyl Ether,Pesticides
+Acrolein,Pesticides
+Alachlor,Pesticides
+Aldicarb,Pesticides
+Pyrethroid ester,Pesticides
+Ametryn,Pesticides
+Phosphonic acids,Pesticides
+Triazine,Pesticides
+Pyridines,Pesticides
+Organothiophosphate,Pesticides
+Strobilurin,Pesticides
+Benzamide,Pesticides
+Carbamate,Pesticides
+Sulfonylurea,Pesticides
+Bentazone,Pesticides
+Nitrobenzoic Acid,Pesticides
+Bromacil,Pesticides
+Bromoxynil,Pesticides
+Thiocarbamate,Pesticides
+Captafol,Pesticides
+Captan,Pesticides
+Carbaryl,Pesticides
+Benzofuran,Pesticides
+Chlorfenvinphos,Pesticides
+Organochlorine,Pesticides
+Phenylurea,Pesticides
+Chlorpyrifos,Pesticides
+Oxazolidinone,Pesticides
+Cypermethrin,Pesticides
+Triazole,Pesticides
+Dalapon,Pesticides
+Dibromochloropropane,Pesticides
+Dichlobenil,Pesticides
+DDD,Pesticides
+Dicamba,Pesticides
+Dichlorvos,Pesticides
+Dichlorobenzene,Pesticides
+Diflufenican,Pesticides
+Dimethenamid,Pesticides
+Dimethomorph,Pesticides
+Dinoseb,Pesticides
+Demeton-S-methyl,Pesticides
+Ethalfluralin,Pesticides
+Fenoxaprop-ethyl,Pesticides
+Morpholine,Pesticides
+Fipronil,Pesticides
+Benzodioxole,Pesticides
+Thiadiazole,Pesticides
+Anilide,Pesticides
+Flurtamone,Pesticides
+Phosphinothricin,Pesticides
+Glyphosate,Pesticides
+Chloroalkanes,Pesticides
+Heptachlor Epoxide,Pesticides
+Enilconazole,Pesticides
+Imidazolinone,Pesticides
+Dichlorophenyl,Pesticides
+Cyclodiene Pesticide,Pesticides
+Isoproturon,Pesticides
+Pyrimidine,Pesticides
+Carbendazim,Pesticides
+MCPA,Pesticides
+"2,4-MCPB",Pesticides
+Mecoprop,Pesticides
+Metalaxyl,Pesticides
+Benzothiazole,Pesticides
+Methomyl,Pesticides
+Carbohydrazide,Pesticides
+Anniline,Pesticides
+Metribuzin,Pesticides
+Organophosphate,Pesticides
+Methoxychlor,Pesticides
+Oxamyl,Pesticides
+Pentachloronitrobenzene,Pesticides
+Dinitroaniline,Pesticides
+Phosalone,Pesticides
+Phosmet,Pesticides
+Picloram,Pesticides
+Picolinafen,Pesticides
+Pirimicarb,Pesticides
+Prometryn,Pesticides
+Propazine,Pesticides
+Simazine,Pesticides
+Sulcotrione,Pesticides
+Organotin Compound,Pesticides
+Terbuthylazine,Pesticides
+Terbutryn,Pesticides
+Tricyclazole,Pesticides
+Benzenamine,Pesticides
+Methyl Chloroform,Toxic Organics
+"1,1,2-TCA",Toxic Organics
+"1,1-DCA",Toxic Organics
+Trichlorobenzene,Toxic Organics
+Propylene Dichloride,Toxic Organics
+Toluene,Toxic Organics
+2-Chlorotoluene,Toxic Organics
+Vinyl chloride,Toxic Organics
+Acrylonitrile,Toxic Organics
+Benzene,Toxic Organics
+Benzene Chloride,Toxic Organics
+Carbon Tetrachloride,Toxic Organics
+Chloroalkanes,Toxic Organics
+Halomethane,Toxic Organics
+Chloroethenes,Toxic Organics
+Esters,Toxic Organics
+Phthalate,Toxic Organics
+Ethylene Dichloride,Toxic Organics
+Ethylbenzene,Toxic Organics
+Isopropylbenzene,Toxic Organics
+Dichlorobenzene,Toxic Organics
+Methylene Dichloride,Toxic Organics
+Xylene,Toxic Organics
+Methyl tert-butyl ether,Toxic Organics
+Nitroamine,Toxic Organics
+Styrene,Toxic Organics
+Trichloroacetic Acid,Toxic Organics
+Halocarbon,Toxic Organics
+Cyanide,Toxic Organics
+Surfactant,Toxic Organics
+Flux,Toxic Organics
+PAH,Toxic Organics
+Phenyl,Toxic Organics

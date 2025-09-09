@@ -1,0 +1,15 @@
+
+Mantel statistic based on Spearman's rank correlation rho 
+
+Call:
+mantel(xdis = sp_dist, ydis = env_dist, method = "spearman",      permutations = 9999) 
+
+Mantel statistic r: 0.4984 
+      Significance: 1e-04 
+
+Upper quantiles of permutations (null model):
+   90%    95%  97.5%    99% 
+0.0875 0.1155 0.1380 0.1636 
+Permutation: free
+Number of permutations: 9999
+

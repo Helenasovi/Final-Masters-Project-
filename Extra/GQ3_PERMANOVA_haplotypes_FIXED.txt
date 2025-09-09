@@ -1,0 +1,11 @@
+Permutation test for adonis under reduced model
+Permutation: free
+Number of permutations: 9999
+
+adonis2(formula = jacc ~ group, data = meta_df, permutations = 9999)
+         Df SumOfSqs      R2      F Pr(>F)    
+Model     3   4.7961 0.22575 5.5397  1e-04 ***
+Residual 57  16.4495 0.77425                  
+Total    60  21.2456 1.00000                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

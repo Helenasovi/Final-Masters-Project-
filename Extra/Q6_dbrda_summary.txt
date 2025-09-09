@@ -1,0 +1,24 @@
+Permutation test for dbrda under reduced model
+Permutation: free
+Number of permutations: 9999
+
+Model: dbrda(formula = d ~ groupMetals + groupPesticides + groupPlastics + `groupToxic Organics`, data = X)
+         Df SumOfSqs      F Pr(>F)    
+Model     3   4.9229 6.0942  1e-04 ***
+Residual 57  15.3482                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+Permutation test for dbrda under reduced model
+Forward tests for axes
+Permutation: free
+Number of permutations: 9999
+
+Model: dbrda(formula = d ~ groupMetals + groupPesticides + groupPlastics + `groupToxic Organics`, data = X)
+         Df SumOfSqs       F Pr(>F)    
+dbRDA1    1   2.7433 10.1881 0.0003 ***
+dbRDA2    1   1.6380  6.0831 0.0076 ** 
+dbRDA3    1   0.5416  2.0113 0.1103    
+Residual 57  15.3482                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+Adjusted R²: 0.203 
